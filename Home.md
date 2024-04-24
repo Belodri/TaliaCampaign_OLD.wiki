@@ -1,0 +1,1 @@
+Collection of useful code snippets. (for now at least)
